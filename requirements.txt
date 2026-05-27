@@ -1,0 +1,3 @@
+python-docx
+beautifulsoup4
+docx2pdf
